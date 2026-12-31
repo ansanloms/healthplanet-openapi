@@ -82,6 +82,10 @@ get:
             正常例:
               value:
                 $ref: ../examples/ResponseGetStatusPedometerFormat/default.yaml
+    401:
+      description: アクセストークンが指定されていない、または無効な場合。エラー内容を示す HTML が返る。
+      content:
+        text/html: {}
 post:
   operationId: postStatusPedometerFormat
   summary: 歩数測定情報の取得。

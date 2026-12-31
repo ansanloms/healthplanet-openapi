@@ -1,6 +1,8 @@
 type: object
 description:
   $ref: ./descriptions/Sphygmomanometer.md
+xml:
+  name: data
 required:
   - date
   - keydata

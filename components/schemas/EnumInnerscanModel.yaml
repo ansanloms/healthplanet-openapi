@@ -1,6 +1,8 @@
 type: string
 description:
   $ref: ./descriptions/EnumInnerscanModel.md
+xml:
+  name: model
 enum:
   - "00000000"
   - "01000001"

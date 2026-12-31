@@ -80,6 +80,10 @@ get:
             正常例:
               value:
                 $ref: ../examples/ResponseGetStatusSphygmomanometerFormat/default.yaml
+    401:
+      description: アクセストークンが指定されていない、または無効な場合。エラー内容を示す HTML が返る。
+      content:
+        text/html: {}
 post:
   operationId: postStatusSphygmomanometerFormat
   summary: 血圧測定情報の取得。

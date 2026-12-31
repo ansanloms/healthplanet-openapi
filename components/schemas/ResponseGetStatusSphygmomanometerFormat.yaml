@@ -1,6 +1,8 @@
 type: object
 description:
   $ref: ./descriptions/ResponseGetStatusSphygmomanometerFormat.md
+xml:
+  name: status
 required:
   - birth_date
   - height
