@@ -22,7 +22,8 @@ get:
       required: true
       description: |
         処理完了時、もしくはエラー発生時のリターン URL 。
-        アプリケーション登録にて指定したドメインの URL もしくは https://www.healthplanet.jp/success.html が指定可能。
+        Web アプリケーションの場合は、登録されたドメイン内の URL と https://www.healthplanet.jp/success.html が指定可能。
+        クライアントアプリケーションの場合は、 https://localhost と https://www.healthplanet.jp/success.html が指定可能。
       schema:
         type: string
         format: uri
