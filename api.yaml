@@ -1,6 +1,6 @@
 openapi: 3.2.1
 info:
-  version: 1.0.1
+  version: 1.0.2
   title: Health Planet API
   description:
     $ref: ./README.md

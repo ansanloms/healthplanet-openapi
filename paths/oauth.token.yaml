@@ -1,6 +1,6 @@
 post:
   operationId: postOauthToken
-  summary: OAuth リクエストトークン取得。
+  summary: OAuth アクセストークン取得・再発行。
   tags:
     - oauth
   description:
