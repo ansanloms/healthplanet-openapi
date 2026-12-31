@@ -1,6 +1,8 @@
 type: string
 description:
   $ref: ./descriptions/EnumPedometerTag.md
+xml:
+  name: tag
 enum:
   - "6331"
 x-enum-varnames:

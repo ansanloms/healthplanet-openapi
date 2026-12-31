@@ -1,6 +1,8 @@
 type: object
 description:
   $ref: ./descriptions/Innerscan.md
+xml:
+  name: data
 required:
   - date
   - keydata

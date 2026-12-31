@@ -1,6 +1,8 @@
 type: string
 description:
   $ref: ./descriptions/EnumInnerscanTag.md
+xml:
+  name: tag
 enum:
   - "6021"
   - "6022"

@@ -21,7 +21,7 @@ post:
               $ref: ../examples/RequestPostOauthToken/default.yaml
   responses:
     200:
-      description: 処理成功時。
+      description: 処理成功時。 `code` が無効な場合も 200 を返し、 `text/html` で `error` を持つ JSON が返る。
       content:
         application/json:
           schema:
@@ -30,3 +30,15 @@ post:
             正常例:
               value:
                 $ref: ../examples/ResponsePostOauthToken/default.yaml
+        text/html:
+          schema:
+            $ref: ../components/schemas/ResponseError.yaml
+    302:
+      description: "`client_id` ・ `client_secret` ・ `grant_type` ・ `refresh_token` が無効な場合。 `redirect_uri` に `error` を query として付けた URL へリダイレクトする。"
+      headers:
+        Location:
+          description: リダイレクト先の URL 。
+          schema:
+            type: string
+            format: uri
+            example: https://www.karadakarute.jp/tanita/?error=invalid_client

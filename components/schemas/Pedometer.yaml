@@ -1,6 +1,8 @@
 type: object
 description:
   $ref: ./descriptions/Pedometer.md
+xml:
+  name: data
 required:
   - date
   - keydata

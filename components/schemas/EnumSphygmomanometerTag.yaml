@@ -1,6 +1,8 @@
 type: string
 description:
   $ref: ./descriptions/EnumSphygmomanometerTag.md
+xml:
+  name: tag
 enum:
   - "622E"
   - "622F"

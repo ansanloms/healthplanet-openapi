@@ -1,6 +1,8 @@
 type: object
 description:
   $ref: ./descriptions/ResponseGetStatusInnerscanFormat.md
+xml:
+  name: status
 required:
   - birth_date
   - height

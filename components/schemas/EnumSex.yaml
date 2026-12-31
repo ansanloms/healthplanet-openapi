@@ -1,6 +1,8 @@
 type: string
 description:
   $ref: ./descriptions/EnumSex.md
+xml:
+  name: sex
 enum:
   - male
   - female
