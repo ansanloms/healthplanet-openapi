@@ -46,6 +46,15 @@ get:
       schema:
         $ref: ../components/schemas/EnumResponseType.yaml
         example: code
+  responses: &responses
+    200:
+      description: ログイン画面の HTML が返る。
+      content:
+        text/html: {}
+    400:
+      description: "`client_id` が登録されていない場合。エラー内容を示す HTML が返る。"
+      content:
+        text/html: {}
 post:
   operationId: postOauthAuth
   summary: OAuth アクセス許可。
@@ -55,3 +64,4 @@ post:
   externalDocs: *externalDocs
   security: *security
   parameters: *parameters
+  responses: *responses
