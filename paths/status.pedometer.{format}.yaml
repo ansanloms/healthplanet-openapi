@@ -1,14 +1,14 @@
 get:
   operationId: getStatusPedometerFormat
   summary: 歩数測定情報の取得。
-  tags:
+  tags: &tags
     - status
   description:
     $ref: ./descriptions/getStatusPedometerFormat.md
-  externalDocs:
+  externalDocs: &externalDocs
     description: Health Planet API 仕様書。
     url: https://www.healthplanet.jp/apis/api.html
-  parameters:
+  parameters: &parameters
     - in: path
       name: format
       required: true
@@ -64,7 +64,7 @@ get:
         example: ["6331"]
       style: form
       explode: false
-  responses:
+  responses: &responses
     200:
       description: 処理成功時。
       content:
@@ -82,3 +82,12 @@ get:
             正常例:
               value:
                 $ref: ../examples/ResponseGetStatusPedometerFormat/default.yaml
+post:
+  operationId: postStatusPedometerFormat
+  summary: 歩数測定情報の取得。
+  tags: *tags
+  description:
+    $ref: ./descriptions/postStatusPedometerFormat.md
+  externalDocs: *externalDocs
+  parameters: *parameters
+  responses: *responses
