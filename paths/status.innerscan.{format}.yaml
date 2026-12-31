@@ -1,14 +1,14 @@
 get:
   operationId: getStatusInnerscanFormat
   summary: 体組成測定情報の取得。
-  tags:
+  tags: &tags
     - status
   description:
     $ref: ./descriptions/getStatusInnerscanFormat.md
-  externalDocs:
+  externalDocs: &externalDocs
     description: Health Planet API 仕様書。
     url: https://www.healthplanet.jp/apis/api.html
-  parameters:
+  parameters: &parameters
     - in: path
       name: format
       required: true
@@ -64,7 +64,7 @@ get:
         example: ["6021", "6022"]
       style: form
       explode: false
-  responses:
+  responses: &responses
     200:
       description: 処理成功時。
       content:
@@ -82,3 +82,12 @@ get:
             正常例:
               value:
                 $ref: ../examples/ResponseGetStatusInnerscanFormat/default.yaml
+post:
+  operationId: postStatusInnerscanFormat
+  summary: 体組成測定情報の取得。
+  tags: *tags
+  description:
+    $ref: ./descriptions/postStatusInnerscanFormat.md
+  externalDocs: *externalDocs
+  parameters: *parameters
+  responses: *responses

@@ -1,15 +1,15 @@
 get:
   operationId: getOauthAuth
   summary: OAuth アクセス許可。
-  tags:
+  tags: &tags
     - oauth
   description:
     $ref: ./descriptions/getOauthAuth.md
-  externalDocs:
+  externalDocs: &externalDocs
     description: Health Planet API 仕様書。
     url: https://www.healthplanet.jp/apis/api.html
-  security: []
-  parameters:
+  security: &security []
+  parameters: &parameters
     - in: query
       name: client_id
       required: true
@@ -46,3 +46,12 @@ get:
       schema:
         $ref: ../components/schemas/EnumResponseType.yaml
         example: code
+post:
+  operationId: postOauthAuth
+  summary: OAuth アクセス許可。
+  tags: *tags
+  description:
+    $ref: ./descriptions/postOauthAuth.md
+  externalDocs: *externalDocs
+  security: *security
+  parameters: *parameters
