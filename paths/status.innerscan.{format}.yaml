@@ -80,8 +80,37 @@ get:
             $ref: ../components/schemas/ResponseGetStatusInnerscanFormat.yaml
           examples:
             正常例:
-              value:
-                $ref: ../examples/ResponseGetStatusInnerscanFormat/default.yaml
+              serializedValue: |
+                <?xml version="1.0" encoding="UTF-8"?>
+                <status>
+                <birth_date>19200709</birth_date>
+                <data>
+                <date>201008200628</date>
+                <keydata>62.15</keydata>
+                <model>01000023</model>
+                <tag>6021</tag>
+                </data>
+                <data>
+                <date>201008200628</date>
+                <keydata>13.00</keydata>
+                <model>01000023</model>
+                <tag>6022</tag>
+                </data>
+                <data>
+                <date>201008200443</date>
+                <keydata>20</keydata>
+                <model>00000000</model>
+                <tag>6021</tag>
+                </data>
+                <data>
+                <date>201008200443</date>
+                <keydata>20</keydata>
+                <model>00000000</model>
+                <tag>6022</tag>
+                </data>
+                <height>170</height>
+                <sex>male</sex>
+                </status>
     401:
       description: アクセストークンが指定されていない、または無効な場合。エラー内容を示す HTML が返る。
       content:

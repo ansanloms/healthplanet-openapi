@@ -78,8 +78,31 @@ get:
             $ref: ../components/schemas/ResponseGetStatusSphygmomanometerFormat.yaml
           examples:
             正常例:
-              value:
-                $ref: ../examples/ResponseGetStatusSphygmomanometerFormat/default.yaml
+              serializedValue: |
+                <?xml version="1.0" encoding="UTF-8"?>
+                <status>
+                <birth_date>19200709</birth_date>
+                <data>
+                <date>201008200628</date>
+                <keydata>120.12</keydata>
+                <model>01000097</model>
+                <tag>622E</tag>
+                </data>
+                <data>
+                <date>201008200628</date>
+                <keydata>80.12</keydata>
+                <model>01000097</model>
+                <tag>622F</tag>
+                </data>
+                <data>
+                <date>201008200443</date>
+                <keydata>60</keydata>
+                <model>00000000</model>
+                <tag>6230</tag>
+                </data>
+                <height>170</height>
+                <sex>male</sex>
+                </status>
     401:
       description: アクセストークンが指定されていない、または無効な場合。エラー内容を示す HTML が返る。
       content:
